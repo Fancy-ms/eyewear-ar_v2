@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-lib/
+public/mediapipe/
+*.tsbuildinfo
+
+# 3D models and photos stay on this machine for now
+public/models/
+*.glb
+*.jpg
+*.jpeg
+*.png
+
+# Vercel project link (`vercel link`)
+.vercel/
+.vercel
+.env*
